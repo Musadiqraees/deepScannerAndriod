@@ -42,9 +42,9 @@ com.example.myapp-ui-graphics-release-40 /Users/raees/.gradle/caches/8.9/transfo
 com.example.myapp-lifecycle-livedata-core-2.7.0-41 /Users/raees/.gradle/caches/8.9/transforms/eacc3d2f8c3f6ac6fde714119d1190d6/transformed/lifecycle-livedata-core-2.7.0/res
 com.example.myapp-material-release-42 /Users/raees/.gradle/caches/8.9/transforms/ee7700db0fb3aa4259500100fd362d44/transformed/material-release/res
 com.example.myapp-ui-tooling-data-release-43 /Users/raees/.gradle/caches/8.9/transforms/f5b0f1cdf45a4e4ed328a4f6a2819d8b/transformed/ui-tooling-data-release/res
-com.example.myapp-resValues-44 /Users/raees/Desktop/DeepFake/app/build/generated/res/resValues/debug
-com.example.myapp-packageDebugResources-45 /Users/raees/Desktop/DeepFake/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
-com.example.myapp-packageDebugResources-46 /Users/raees/Desktop/DeepFake/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
-com.example.myapp-debug-47 /Users/raees/Desktop/DeepFake/app/build/intermediates/merged_res/debug/mergeDebugResources
-com.example.myapp-debug-48 /Users/raees/Desktop/DeepFake/app/src/debug/res
-com.example.myapp-main-49 /Users/raees/Desktop/DeepFake/app/src/main/res
+com.example.myapp-resValues-44 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/build/generated/res/resValues/debug
+com.example.myapp-packageDebugResources-45 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.myapp-packageDebugResources-46 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.myapp-debug-47 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.myapp-debug-48 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/debug/res
+com.example.myapp-main-49 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/res

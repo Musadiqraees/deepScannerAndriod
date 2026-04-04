@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.1" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.myapp.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.xml.file_paths"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/xml/file_paths.xml"
+            line="2"
+            column="1"
+            startOffset="39"
+            endLine="4"
+            endColumn="9"
+            endOffset="162"/>
+        <entry
+            name="model"
+            string="drawable[ic_launcher_background(U),ic_launcher_foreground(U),ic_launcher_foreground_1(R)],mipmap[ic_launcher(U),ic_launcher_round(U)],string[app_name(U)],style[Theme_MyApp(U)],xml[data_extraction_rules(U),backup_rules(U),network_security_config(U),file_paths(D)];1^2,3^0^1,4^0^1;;;"/>
+    </map>
+
+</incidents>

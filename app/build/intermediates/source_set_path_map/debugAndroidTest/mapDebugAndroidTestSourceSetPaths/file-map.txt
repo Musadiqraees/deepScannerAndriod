@@ -29,7 +29,7 @@ com.example.myapp.test.app-annotation-experimental-1.4.0-27 /Users/raees/.gradle
 com.example.myapp.test.app-savedstate-1.2.1-28 /Users/raees/.gradle/caches/8.9/transforms/e6f0968af223d05a12bf6a39797bdc0b/transformed/savedstate-1.2.1/res
 com.example.myapp.test.app-ui-graphics-release-29 /Users/raees/.gradle/caches/8.9/transforms/ea27611b7718571e921bd7abaa590a32/transformed/ui-graphics-release/res
 com.example.myapp.test.app-lifecycle-livedata-core-2.7.0-30 /Users/raees/.gradle/caches/8.9/transforms/eacc3d2f8c3f6ac6fde714119d1190d6/transformed/lifecycle-livedata-core-2.7.0/res
-com.example.myapp.test.app-androidTest-31 /Users/raees/Downloads/MyFirstAndroidApp/app/build/generated/res/resValues/androidTest/debug
-com.example.myapp.test.app-mergeDebugAndroidTestResources-32 /Users/raees/Downloads/MyFirstAndroidApp/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
-com.example.myapp.test.app-mergeDebugAndroidTestResources-33 /Users/raees/Downloads/MyFirstAndroidApp/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
-com.example.myapp.test.app-debugAndroidTest-34 /Users/raees/Downloads/MyFirstAndroidApp/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources
+com.example.myapp.test.app-androidTest-31 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/build/generated/res/resValues/androidTest/debug
+com.example.myapp.test.app-mergeDebugAndroidTestResources-32 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.example.myapp.test.app-mergeDebugAndroidTestResources-33 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.example.myapp.test.app-debugAndroidTest-34 /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

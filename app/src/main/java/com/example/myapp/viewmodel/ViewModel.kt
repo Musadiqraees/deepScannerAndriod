@@ -1,84 +1,49 @@
 package com.example.myapp.viewmodel
 
+import android.content.ContentResolver
 import android.net.Uri
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.setValue
+import androidx.compose.runtime.*
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.myapp.data.model.DeepFakeResult
-import com.example.myapp.data.model.MediaType
-import com.example.myapp.data.model.ScanResult
+import com.example.myapp.data.model.*
 import com.example.myapp.data.remote.ServerApi
 import kotlinx.coroutines.launch
 
 class DeepFakeViewModel : ViewModel() {
-
     private val serverApi = ServerApi()
 
-    var scanResults by mutableStateOf<List<ScanResult>>(emptyList())
-        private set
-
     var isScanning by mutableStateOf(false)
-        private set
-
-    var finalResult by mutableStateOf<DeepFakeResult?>(null)
-        private set
-
-    var errorMessage by mutableStateOf<String?>(null)
-        private set
-
-    // Track progress for UI
     var scanProgress by mutableStateOf(0)
-        private set
+    var finalResult by mutableStateOf<DeepFakeResult?>(null)
+    var errorMessage by mutableStateOf<String?>(null)
 
-    fun checkDeepFake(mediaUri: Uri, mediaType: MediaType) {
+    fun checkDeepFake(contentResolver: ContentResolver, mediaUri: Uri, mediaType: MediaType) {
         viewModelScope.launch {
             isScanning = true
             errorMessage = null
-            scanProgress = 0
+            scanProgress = 10
 
-            try {
-                // Step 1: Upload and get job_id
-                scanProgress = 10
-                val startResult = serverApi.startDetection(mediaUri, mediaType)
+            val startResult = serverApi.startDetection(contentResolver, mediaUri, mediaType)
 
-                startResult.fold(
-                    onSuccess = { jobId ->
-                        scanProgress = 20
-
-                        // Step 2: Poll for results
-                        val result = serverApi.pollForResults(jobId)
-
-                        result.fold(
-                            onSuccess = { deepFakeResult ->
-                                scanProgress = 100
-                                scanResults = deepFakeResult.individualResults
-                                finalResult = deepFakeResult
-                            },
-                            onFailure = { error ->
-                                scanProgress = 0
-                                errorMessage = "Analysis failed: ${error.message}"
-                            }
-                        )
-                    },
-                    onFailure = { error ->
-                        scanProgress = 0
-                        errorMessage = "Upload failed: ${error.message}"
-                    }
-                )
-
-            } catch (e: Exception) {
-                scanProgress = 0
-                errorMessage = "Scan failed: ${e.message}"
-            } finally {
-                isScanning = false
-            }
+            startResult.fold(
+                onSuccess = { jobId ->
+                    scanProgress = 30
+                    val result = serverApi.pollForResults(jobId)
+                    result.fold(
+                        onSuccess = {
+                            finalResult = it
+                            scanProgress = 100
+                        },
+                        onFailure = { errorMessage = it.message }
+                    )
+                },
+                onFailure = { errorMessage = "Upload Error: ${it.message}" }
+            )
+            isScanning = false
         }
     }
 
     fun clearResults() {
-        scanResults = emptyList()
         finalResult = null
         errorMessage = null
         scanProgress = 0

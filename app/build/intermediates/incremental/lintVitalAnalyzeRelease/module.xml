@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="/Users/raees/Desktop/DeepProject/deepScannerAndriod/app"
+    name=":app"
+    type="APP"
+    maven="MyFirstAndroidApp:app:unspecified"
+    agpVersion="8.7.1"
+    buildFolder="build"
+    bootClassPath="/Users/raees/Library/Android/sdk/platforms/android-34/android.jar:/Users/raees/Library/Android/sdk/build-tools/34.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

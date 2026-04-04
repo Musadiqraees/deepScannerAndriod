@@ -40,23 +40,6 @@
                     }
                 },
                 {
-                    "source": "/Users/raees/Desktop/DeepFake/app/src/main/res/values/themes.xml",
-                    "from": {
-                        "startLines": "1",
-                        "startColumns": "4",
-                        "startOffsets": "63",
-                        "endColumns": "82",
-                        "endOffsets": "141"
-                    },
-                    "to": {
-                        "startLines": "209",
-                        "startColumns": "4",
-                        "startOffsets": "13321",
-                        "endColumns": "81",
-                        "endOffsets": "13398"
-                    }
-                },
-                {
                     "source": "/Users/raees/.gradle/caches/8.9/transforms/36e7ac2687f4b48b65b77bd420e823f7/transformed/lifecycle-runtime-2.7.0/res/values/values.xml",
                     "from": {
                         "startLines": "2",
@@ -131,6 +114,23 @@
                     }
                 },
                 {
+                    "source": "/Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "49",
+                        "endOffsets": "61"
+                    },
+                    "to": {
+                        "startLines": "100",
+                        "startColumns": "4",
+                        "startOffsets": "6070",
+                        "endColumns": "49",
+                        "endOffsets": "6115"
+                    }
+                },
+                {
                     "source": "/Users/raees/.gradle/caches/8.9/transforms/45f0d126f7167acb223fc187ebfd0382/transformed/startup-runtime-1.1.1/res/values/values.xml",
                     "from": {
                         "startLines": "2",
@@ -199,20 +199,20 @@
                     }
                 },
                 {
-                    "source": "/Users/raees/Desktop/DeepFake/app/src/main/res/values/strings.xml",
+                    "source": "/Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/res/values/themes.xml",
                     "from": {
                         "startLines": "1",
                         "startColumns": "4",
-                        "startOffsets": "16",
-                        "endColumns": "49",
-                        "endOffsets": "61"
+                        "startOffsets": "63",
+                        "endColumns": "82",
+                        "endOffsets": "141"
                     },
                     "to": {
-                        "startLines": "100",
+                        "startLines": "209",
                         "startColumns": "4",
-                        "startOffsets": "6070",
-                        "endColumns": "49",
-                        "endOffsets": "6115"
+                        "startOffsets": "13321",
+                        "endColumns": "81",
+                        "endOffsets": "13398"
                     }
                 },
                 {

@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:2:1-32:12
-INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:2:1-32:12
-INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:2:1-32:12
-INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:2:1-32:12
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:2:1-33:12
 MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/raees/.gradle/caches/8.9/transforms/49d9307909c71b4217cf6f1c7fb4c177/transformed/material3-release/AndroidManifest.xml:17:1-22:12
 MERGED from [io.coil-kt:coil-compose:2.6.0] /Users/raees/.gradle/caches/8.9/transforms/c735ed9cb1f69a1f54f992f4ebc51646/transformed/coil-compose-2.6.0/AndroidManifest.xml:2:1-7:12
 MERGED from [io.coil-kt:coil-compose-base:2.6.0] /Users/raees/.gradle/caches/8.9/transforms/75c0f1e656dea1f96c636e0fd195ab00/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:2:1-7:12
@@ -60,30 +60,34 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/raees/.gradle/caches
 MERGED from [androidx.tracing:tracing:1.0.0] /Users/raees/.gradle/caches/8.9/transforms/0750b6ae3a66678c8ce25752f48309a7/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/raees/.gradle/caches/8.9/transforms/9a3f0af2aa6dcb5ae50d452818952bb6/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
 	package
-		INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml
 	android:versionName
-		INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml
 	xmlns:tools
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:3:5-51
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:3:5-51
 	android:versionCode
-		INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml
 	xmlns:android
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:2:11-69
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:2:11-69
 uses-permission#android.permission.READ_MEDIA_IMAGES
-ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:5:5-76
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:5:5-76
 	android:name
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:5:22-73
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:5:22-73
 uses-permission#android.permission.READ_MEDIA_VIDEO
-ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:6:5-75
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:6:5-75
 	android:name
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:6:22-72
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:6:22-72
 uses-permission#android.permission.READ_MEDIA_AUDIO
-ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:7:5-75
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:7:5-75
 	android:name
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:7:22-72
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:7:22-72
+uses-permission#android.permission.INTERNET
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:8:5-67
+	android:name
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:8:22-64
 application
-ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:9:5-31:19
-INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:9:5-31:19
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:10:5-32:19
+INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:10:5-32:19
 MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/raees/.gradle/caches/8.9/transforms/cf04f1bc41f1ad81d180da52403a4f1a/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/raees/.gradle/caches/8.9/transforms/cf04f1bc41f1ad81d180da52403a4f1a/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/raees/.gradle/caches/8.9/transforms/817761745dd253412de796955a188840/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:22:5-26:19
@@ -101,51 +105,51 @@ MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/raees/.gra
 MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/raees/.gradle/caches/8.9/transforms/45f0d126f7167acb223fc187ebfd0382/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/raees/.gradle/caches/8.9/transforms/45f0d126f7167acb223fc187ebfd0382/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 	android:extractNativeLibs
-		INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] /Users/raees/.gradle/caches/8.9/transforms/b4741fd8578ee743cd66d86f901b8074/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:16:9-35
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:17:9-35
 	android:label
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:14:9-41
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:15:9-41
 	android:fullBackupContent
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:12:9-54
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:13:9-54
 	android:roundIcon
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:15:9-54
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:16:9-54
 	tools:targetApi
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:19:9-29
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:20:9-29
 	android:icon
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:13:9-43
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:14:9-43
 	android:allowBackup
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:10:9-35
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:11:9-35
 	android:theme
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:17:9-43
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:18:9-43
 	android:networkSecurityConfig
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:18:9-69
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:19:9-69
 	android:dataExtractionRules
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:11:9-65
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:12:9-65
 activity#com.example.myapp.MainActivity
-ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:22:9-30:20
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:23:9-31:20
 	android:exported
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:24:13-36
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:25:13-36
 	android:theme
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:25:13-47
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:26:13-47
 	android:name
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:23:13-41
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:24:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:26:13-29:29
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:27:13-30:29
 action#android.intent.action.MAIN
-ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:27:17-69
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:28:17-69
 	android:name
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:27:25-66
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:28:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:28:17-77
+ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:29:17-77
 	android:name
-		ADDED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml:28:27-74
+		ADDED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml:29:27-74
 uses-sdk
-INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml
-INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml
+INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml
+INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml
 MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/raees/.gradle/caches/8.9/transforms/49d9307909c71b4217cf6f1c7fb4c177/transformed/material3-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/raees/.gradle/caches/8.9/transforms/49d9307909c71b4217cf6f1c7fb4c177/transformed/material3-release/AndroidManifest.xml:20:5-44
 MERGED from [io.coil-kt:coil-compose:2.6.0] /Users/raees/.gradle/caches/8.9/transforms/c735ed9cb1f69a1f54f992f4ebc51646/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44
@@ -257,9 +261,9 @@ MERGED from [androidx.tracing:tracing:1.0.0] /Users/raees/.gradle/caches/8.9/tra
 MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/raees/.gradle/caches/8.9/transforms/9a3f0af2aa6dcb5ae50d452818952bb6/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/raees/.gradle/caches/8.9/transforms/9a3f0af2aa6dcb5ae50d452818952bb6/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
 	android:targetSdkVersion
-		INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from /Users/raees/Desktop/DeepFake/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/raees/Desktop/DeepProject/deepScannerAndriod/app/src/main/AndroidManifest.xml
 activity#androidx.compose.ui.tooling.PreviewActivity
 ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/raees/.gradle/caches/8.9/transforms/cf04f1bc41f1ad81d180da52403a4f1a/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
 	android:exported
