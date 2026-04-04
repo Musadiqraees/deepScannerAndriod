@@ -14,6 +14,7 @@ class DeepFakeViewModel : ViewModel() {
 
     var isScanning by mutableStateOf(false)
     var scanProgress by mutableStateOf(0)
+    var showHistoryMessage by mutableStateOf(false) // New State
     var finalResult by mutableStateOf<DeepFakeResult?>(null)
     var errorMessage by mutableStateOf<String?>(null)
 
@@ -21,31 +22,45 @@ class DeepFakeViewModel : ViewModel() {
         viewModelScope.launch {
             isScanning = true
             errorMessage = null
+            showHistoryMessage = false
             scanProgress = 10
 
+            // 1. START THE DETECTION (The Upload)
             val startResult = serverApi.startDetection(contentResolver, mediaUri, mediaType)
 
             startResult.fold(
                 onSuccess = { jobId ->
-                    scanProgress = 30
-                    val result = serverApi.pollForResults(jobId)
-                    result.fold(
-                        onSuccess = {
-                            finalResult = it
-                            scanProgress = 100
-                        },
-                        onFailure = { errorMessage = it.message }
-                    )
+                    // SUCCESS: The server has the file and gave us a Job ID
+                    scanProgress = 100
+                    isScanning = false // STOP the loading spinner now!
+                    showHistoryMessage = true // This will show your "Check History" UI
+
+                    // OPTIONAL: If you still want to poll in the background
+                    // without blocking the UI spinner, launch a NEW coroutine:
+                    /*
+                    viewModelScope.launch {
+                        pollInBackground(jobId)
+                    }
+                    */
                 },
-                onFailure = { errorMessage = "Upload Error: ${it.message}" }
+                onFailure = {
+                    errorMessage = "Upload Error: ${it.message}"
+                    isScanning = false
+                }
             )
-            isScanning = false
         }
+    }
+
+    // Move the polling to a separate function if you want to keep watching it
+    private suspend fun pollInBackground(jobId: String) {
+        val result = serverApi.pollForResults(jobId)
+        result.onSuccess { finalResult = it }
     }
 
     fun clearResults() {
         finalResult = null
         errorMessage = null
         scanProgress = 0
+        showHistoryMessage = false
     }
 }
